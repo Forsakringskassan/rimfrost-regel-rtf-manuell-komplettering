@@ -65,11 +65,13 @@ class RtfKompletteringOulTest extends AbstractRegelKompletteringTestBase
    {
       var handlaggningId = UUID.randomUUID();
       var handlaggning = handlaggningSomKraverKomplettering();
-      Mockito.when(handlaggningAdapter.readHandlaggning(handlaggningId)).thenReturn(handlaggning);
+      var handlaggningInstanceBaseUrl = "http://handlaggning.url";
+      Mockito.when(handlaggningAdapter.readHandlaggning(handlaggningInstanceBaseUrl, handlaggningId)).thenReturn(handlaggning);
       Mockito.when(erbjudandeReferensdata.getErbjudandeNamn(Mockito.any())).thenReturn("Vård av husdjur");
 
       var payload = RegelTestData.newRegelRequestMessagePayload(handlaggningId.toString());
       payload.getData().setProcessvyUrl("/process/vah");
+      payload.getData().setHandlaggningInstanceBaseUrl(handlaggningInstanceBaseUrl);
       inMemoryConnector.source(RegelKafkaConnector.regelRequestsChannel).send(payload);
 
       var captor = ArgumentCaptor.forClass(OulUppgiftSpec.class);
@@ -86,7 +88,8 @@ class RtfKompletteringOulTest extends AbstractRegelKompletteringTestBase
    {
       var handlaggningId = UUID.randomUUID();
       var handlaggning = handlaggningSomKraverKomplettering();
-      Mockito.when(handlaggningAdapter.readHandlaggning(handlaggningId)).thenReturn(handlaggning);
+      Mockito.when(handlaggningAdapter.readHandlaggning(RegelTestData.HANDLAGGNING_INSTANCE_BASE_URL, handlaggningId))
+            .thenReturn(handlaggning);
       Mockito.when(erbjudandeReferensdata.getErbjudandeNamn(Mockito.any())).thenReturn("Vård av husdjur");
 
       var payload = RegelTestData.newRegelRequestMessagePayload(handlaggningId.toString());
