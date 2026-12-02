@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-regel-rtf-manuell-komplettering.
 
+## 0.2.0 (2026-12-02)
+
+### Features
+
+-  Bump dependencies ([9d8ef](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering/commit/9d8ef3a9ab7fd90) Lars Persson)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([fe83a](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering/commit/fe83acc455af2f0) renovate[bot])  
 ## 0.1.6 (2026-11-26)
 
 ### Bug Fixes
