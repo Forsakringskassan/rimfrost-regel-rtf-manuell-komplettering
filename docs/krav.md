@@ -151,6 +151,11 @@ Regeln prenumererar på förändringar i identitetsdata via ramverkets stöd fö
   `komplettering.personnummer-typ-id` med det typId-värde som identifierar personnummer-rollen i
   `rollerIYrkande`, t.ex. `c5f2e2b4-9143-4160-8f4b-30c172f0ac05`.
 
+### RTFMK-FR-10 — Uppgiftens namn
+
+- **RTFMK-FR-10.1** Uppgiften ska heta "Komplettering" (`specifikation.namn` i `config.yaml`). Namnet blir
+  uppgiftens regel i OUL och visas i handläggarportalen och i admin. (DBG-FR-04.2, FKPOC-1574)
+
 ---
 
 ## 3. Icke-funktionella krav

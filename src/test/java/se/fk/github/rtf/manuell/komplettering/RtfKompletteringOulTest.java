@@ -60,7 +60,7 @@ class RtfKompletteringOulTest extends AbstractRegelKompletteringTestBase
    }
 
    @Test
-   @DisplayName("OUL-uppgiften skapas med aktivitetId och processvyUrl från regelanropet")
+   @DisplayName("OUL-uppgiften skapas med regelnamnet Komplettering, aktivitetId och processvyUrl från regelanropet")
    void should_create_oul_uppgift_with_aktivitet_id_and_processvy_url() throws Exception
    {
       var handlaggningId = UUID.randomUUID();
@@ -80,6 +80,7 @@ class RtfKompletteringOulTest extends AbstractRegelKompletteringTestBase
 
       assertEquals(UUID.fromString(payload.getData().getAktivitetId()), oulUppgiftSpec.aktivitetId());
       assertEquals("/process/vah", oulUppgiftSpec.processvyUrl());
+      assertEquals("Komplettering", oulUppgiftSpec.regel());
    }
 
    @Test
