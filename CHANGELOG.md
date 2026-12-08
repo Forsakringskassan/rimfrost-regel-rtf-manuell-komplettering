@@ -2,6 +2,16 @@
 
 Changelog of rimfrost-regel-rtf-manuell-komplettering.
 
+## 0.2.1 (2026-12-08)
+
+### Bug Fixes
+
+-  åtgärda review-kommentarer (FKPOC-1574) ([317cf](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering/commit/317cfa26b093321) LisaWedin_Ductus)  
+-  rename task to "Komplettering" (FKPOC-1574) ([b3400](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering/commit/b34003f9a3bf4b6) LisaWedin_Ductus)  
+
+### Dependency updates
+
+- update dependency se.fk.rimfrost.framework.regel:rimfrost-framework-regel to v1.7.2 ([e2afe](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering/commit/e2afe312d597964) renovate[bot])  
 ## 0.2.0 (2026-12-02)
 
 ### Features
