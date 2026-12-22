@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-regel-rtf-manuell-komplettering.
 
+## 0.3.0 (2026-12-22)
+
+### Features
+
+-  bump rimfrost-framework-regel-komplettering to 0.6.0 so the SID check sends anvandare as Idtyp (FKPOC-1653) ([220f4](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering/commit/220f4d69b02b501) LisaWedin_Ductus)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([b58db](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering/commit/b58db9760e18e20) renovate[bot])  
 ## 0.2.1 (2026-12-08)
 
 ### Bug Fixes
