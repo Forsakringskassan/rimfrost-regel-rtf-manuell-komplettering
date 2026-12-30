@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-regel-rtf-manuell-komplettering.
 
+## 0.4.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([af93d](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering/commit/af93d5d6f2b5e06) Ulf Slunga)  
+
 ## 0.3.0 (2026-12-22)
 
 ### Features
